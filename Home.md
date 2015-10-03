@@ -12,4 +12,4 @@ If any of you is having problems and is new to debugging, here some steps to ana
 
 1. Start the OwnNotesApp or generally perform the step causing a problem on your mobile and watch the output in the shell window. Note that you probably should turn on the "long logcat output" option in the settings of the app.
 
-For example you can see if the app connects at all, what URL it is querying and what content it received.
+For example you can see if the app connects at all, what URL it is querying and what content it received. You can find more information on bug-reporting within the contributing file (https://github.com/aykit/MyOwnNotes/blob/master/CONTRIBUTING.rst).
